@@ -1,0 +1,140 @@
+
+.schedule-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 32px;
+  align-items: start;
+}
+
+
+.agenda-box {
+  height: 440px;
+  overflow: auto;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+
+.agenda-title {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 24px;
+  background-color: var(--color-dark);
+  color: #FFFFFF;
+}
+
+.agenda-title h2 {
+  font-size: 20px;
+}
+
+.agenda-row {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 20px;
+  padding: 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.agenda-day {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.agenda-hour {
+  display: block;
+  margin-top: 4px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.agenda-row h3 {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+
+.reminder-title {
+  margin: 12px 0;
+}
+
+.reminder-link {
+  margin-top: 16px;
+  text-align: center;
+}
+
+
+.table-scroll {
+  overflow-x: auto;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+
+table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+}
+
+caption {
+  padding: 16px 20px;
+  font-size: 13px;
+  color: var(--color-muted);
+  text-align: start;
+}
+
+th,
+td {
+  padding: 16px 20px;
+  border-top: 1px solid var(--color-border);
+  font-size: 14px;
+  text-align: start;
+}
+
+th {
+  background-color: var(--color-soft);
+  color: var(--color-primary);
+}
+
+
+@media (max-width: 1023px) {
+  .schedule-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+}
+
+
+@media (max-width: 639px) {
+  .agenda-box {
+    height: 400px;
+  }
+
+  .agenda-title {
+    padding: 16px;
+  }
+
+  .agenda-title h2 {
+    font-size: 18px;
+  }
+
+  .agenda-row {
+    grid-template-columns: 68px 1fr;
+    gap: 12px;
+    padding: 20px;
+  }
+
+  .agenda-row h3 {
+    font-size: 16px;
+  }
+}
