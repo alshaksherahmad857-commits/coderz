@@ -1,0 +1,90 @@
+
+
+.widget-page {
+  padding: 16px;
+  font-size: 13px;
+}
+
+.widget-page h1 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.widget-text {
+  margin-bottom: 12px;
+  color: var(--color-muted);
+}
+
+
+.widget-page .badge {
+  margin-bottom: 8px;
+  padding: 3px 8px;
+  font-size: 11px;
+}
+
+.lesson-frame {
+  display: block;
+  width: 100%;
+  height: 190px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background-color: var(--color-surface);
+}
+
+
+.lesson-card {
+  padding: 16px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.lesson-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.lesson-links a {
+  padding: 7px 10px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  font-size: 12px;
+  color: var(--color-primary);
+}
+
+.lesson-links a:hover {
+  background-color: var(--color-soft);
+}
+
+.lesson-links a:focus-visible {
+  outline-offset: 2px;
+}
+
+@media (max-width: 400px) {
+  .widget-page {
+    padding: 12px;
+  }
+
+  .widget-page h1 {
+    font-size: 16px;
+  }
+
+  .lesson-frame {
+    height: 240px;
+  }
+
+  .lesson-card {
+    padding: 12px;
+  }
+
+  .lesson-links {
+    gap: 6px;
+  }
+
+  .lesson-links a {
+    padding: 6px 8px;
+    font-size: 11px;
+  }
+}
